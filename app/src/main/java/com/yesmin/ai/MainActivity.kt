@@ -54,7 +54,7 @@ class MainActivity : Activity() {
 
         voice.setOnClickListener {
             try {
-                val intent = Intent(
+                val intent = Intent(hai 
                     RecognizerIntent.ACTION_RECOGNIZE_SPEECH
                 )
                 intent.putExtra(
