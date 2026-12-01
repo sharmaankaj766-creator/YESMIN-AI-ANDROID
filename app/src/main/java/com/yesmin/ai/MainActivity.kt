@@ -1,3 +1,4 @@
+
 package com.yesmin.ai
 
 import android.app.Activity
@@ -54,7 +55,7 @@ class MainActivity : Activity() {
 
         voice.setOnClickListener {
             try {
-                val intent = Intent(hai 
+                val intent = Intent(
                     RecognizerIntent.ACTION_RECOGNIZE_SPEECH
                 )
                 intent.putExtra(
